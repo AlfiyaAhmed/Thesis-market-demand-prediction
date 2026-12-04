@@ -60,8 +60,8 @@ and limitations.
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/thesis-market-demand-prediction.git
-cd thesis-market-demand-prediction
+git clone https://github.com/AlfiyaAhmed/Thesis-market-demand-prediction.git
+cd Thesis-market-demand-prediction
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
